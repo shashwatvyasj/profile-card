@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile Card</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f4f4f9;
+      font-family: system-ui, sans-serif;
+    }
+    .card {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      width: 280px;
+    }
+    .avatar {
+      width: 80px;
+      height: 80px;
+      background: #4f46e5;
+      color: white;
+      border-radius: 50%;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin: 0 auto 1rem;
+    }
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.6rem 1.2rem;
+      background: #4f46e5;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background 0.2s;
+    }
+    .btn:hover {
+      background: #3730a3;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">
+  <img src="Shashiii.png" alt="Shashwat Vyas">
+</div>
+    <h2>Shashwat Vyas</h2>
+    <p>Frontend Developer &amp; UI Designer </p>
+    <a href="#" class="btn">Connect</a>
+  </div>
+</body>
+</html>
